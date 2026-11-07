@@ -334,6 +334,14 @@
       "fork": false,
       "description": "OrbStack의 Android·Iris와 Hermes Agent를 연결해 방별 대화와 비서·클론 프로필을 운영하는 카카오톡 에이전트.",
       "illustration": "assets/illustrations/categories/projects.png"
+    },
+    {
+      "id": 1449032771,
+      "name": "proj-gwangju",
+      "private": true,
+      "fork": false,
+      "description": "광주 여행 장소의 방문 기록과 날짜별 일정·동선을 관리하는 웹 앱.",
+      "illustration": "assets/illustrations/categories/projects.png"
     }
   ]
 }
