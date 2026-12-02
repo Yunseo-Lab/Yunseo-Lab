@@ -3,7 +3,7 @@ import argparse
 import json
 import subprocess
 from pathlib import Path
-from profile_data import ROOT, load_data, validate, category_for
+from profile_data import ROOT, load_data, validate, category_for, excluded_from_profile
 
 
 def gh(*args):
@@ -19,12 +19,17 @@ def reconcile(profile, current, snapshot, allow_removals=False):
     if not rows or len({r['id'] for r in rows}) != len(rows):
         raise ValueError('Empty or duplicate GitHub inventory; no local files were changed')
     previous = {r['id']: r for r in current}
-    missing = [r['name'] for r in current if r['id'] not in {n['id'] for n in rows}]
+    remote_ids = {row['id'] for row in rows}
+    missing = [r['name'] for r in current if r['id'] not in remote_ids]
     if missing and not allow_removals:
         raise ValueError('Missing repositories: ' + ', '.join(missing) + '. Verify account access/deletion/transfer before --allow-removals.')
     output, changes = [], []
     for row in rows:
         old = previous.get(row['id'])
+        if excluded_from_profile(row):
+            if old is not None:
+                changes.append('EXCLUDE ' + old['name'] + ' from profile')
+            continue
         repo = dict(old or {'id': row['id']})
         for field in ['name', 'private', 'fork', 'description']:
             repo[field] = row[field]

@@ -296,7 +296,7 @@
       "name": "proj-engram",
       "private": true,
       "fork": false,
-      "description": "Personal intelligence hub and agent memory bank powered by Glance, Helix Foundry, and an LLM Wiki.",
+      "description": "Glance·Helix Foundry·LLM Wiki를 연결한 개인 지식 허브와 에이전트 메모리 뱅크.",
       "illustration": "assets/illustrations/cards/engram.png",
       "description_override": "Glance·Helix Foundry·LLM Wiki를 연결한 개인 지식 허브와 에이전트 메모리 뱅크."
     },
@@ -305,7 +305,7 @@
       "name": "proj-planner",
       "private": true,
       "fork": false,
-      "description": "Personal monthly and hourly weekly planner with a Hallmark Hum design",
+      "description": "Hallmark Hum 디자인을 적용한 월간·시간대별 주간 플래너.",
       "illustration": "assets/illustrations/cards/planner.png",
       "description_override": "월간 계획과 시간 단위 주간 일정을 관리하는 개인 플래너."
     },
@@ -329,7 +329,7 @@
     },
     {
       "id": 1436630915,
-      "name": "proj-kakao-agent",
+      "name": "proj-kakaotalk-for-agent",
       "private": true,
       "fork": false,
       "description": "OrbStack의 Android·Iris와 Hermes Agent를 연결해 방별 대화와 비서·클론 프로필을 운영하는 카카오톡 에이전트.",
@@ -341,6 +341,14 @@
       "private": true,
       "fork": false,
       "description": "광주 여행 장소의 방문 기록과 날짜별 일정·동선을 관리하는 웹 앱.",
+      "illustration": "assets/illustrations/categories/projects.png"
+    },
+    {
+      "id": 1465081621,
+      "name": "proj-stickys",
+      "private": true,
+      "fork": false,
+      "description": "Stickys macOS 앱과 배포 사이트.",
       "illustration": "assets/illustrations/categories/projects.png"
     }
   ]

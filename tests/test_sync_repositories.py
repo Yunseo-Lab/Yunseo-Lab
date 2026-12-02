@@ -61,6 +61,31 @@ class RepositoryChanges(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'accurate GitHub description'):
             reconcile(self.profile, self.current, self.remote)
 
+    def test_new_private_prefix_repo_is_excluded_without_reading_description(self):
+        excluded = dict(self.remote[0], id=9999999999, name='private-example')
+        del excluded['description']
+        result, changes = reconcile(self.profile, self.current, [self.remote + [excluded]])
+        self.assertEqual(result, self.current)
+        self.assertEqual(changes, [])
+
+    def test_renaming_to_private_prefix_removes_existing_entry(self):
+        self.remote[0]['name'] = 'private-example'
+        visible = dict(self.remote[0], id=9999999999, name='proj-other')
+        result, changes = reconcile(self.profile, self.current, self.remote + [visible])
+        self.assertEqual([r['name'] for r in result], ['proj-other'])
+        self.assertIn('EXCLUDE proj-engram from profile', changes)
+        self.assertNotIn('private-example', '\n'.join(changes))
+
+    def test_public_repo_cannot_use_reserved_private_prefix(self):
+        self.remote[0].update(name='private-example', private=False)
+        with self.assertRaisesRegex(ValueError, 'reserved for private'):
+            reconcile(self.profile, self.current, self.remote)
+
+    def test_manual_private_prefix_entry_is_rejected(self):
+        entry = dict(self.current[0], name='private-example')
+        with self.assertRaisesRegex(ValueError, 'cannot appear in profile data'):
+            category_for(entry, self.profile)
+
 
 if __name__ == '__main__':
     unittest.main()

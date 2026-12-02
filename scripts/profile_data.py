@@ -16,7 +16,17 @@ def load_data(root=ROOT):
     return profile, document['repositories']
 
 
+def excluded_from_profile(repo):
+    if not repo['name'].casefold().startswith('private-'):
+        return False
+    if not repo['private']:
+        raise ValueError('The private- prefix is reserved for private repositories excluded from the profile')
+    return True
+
+
 def category_for(repo, profile):
+    if excluded_from_profile(repo):
+        raise ValueError('Repositories with the private- prefix cannot appear in profile data')
     categories = {c['key']: c for c in profile['categories']}
     prefixes = [c['prefix'] for c in categories.values() if c['prefix']]
     name = repo['name']
