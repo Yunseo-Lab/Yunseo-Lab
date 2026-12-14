@@ -350,6 +350,14 @@
       "fork": false,
       "description": "Stickys macOS 앱과 배포 사이트.",
       "illustration": "assets/illustrations/categories/projects.png"
+    },
+    {
+      "id": 1496198580,
+      "name": "proj-float",
+      "private": true,
+      "fork": false,
+      "description": "메모와 할 일을 띄우고 에이전트로 맞춤 위젯을 만드는 macOS 데스크탑 앱 프로젝트.",
+      "illustration": "assets/illustrations/categories/projects.png"
     }
   ]
 }
