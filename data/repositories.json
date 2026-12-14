@@ -268,14 +268,6 @@
       "illustration": "assets/illustrations/categories/study.png"
     },
     {
-      "id": 1335771029,
-      "name": "proj-game",
-      "private": true,
-      "fork": false,
-      "description": "Unity 기반 2D 정치 풍자 엔드리스 러너의 Android·iOS 게임 프로토타입.",
-      "illustration": "assets/illustrations/cards/floe.png"
-    },
-    {
       "id": 1335787474,
       "name": "tool-cgv-imax-helper",
       "private": true,
