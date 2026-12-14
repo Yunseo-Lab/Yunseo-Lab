@@ -277,15 +277,6 @@
       "description_override": "Glance·Helix Foundry·LLM Wiki를 연결한 개인 지식 허브와 에이전트 메모리 뱅크."
     },
     {
-      "id": 1434369314,
-      "name": "proj-planner",
-      "private": true,
-      "fork": false,
-      "description": "Hallmark Hum 디자인을 적용한 월간·시간대별 주간 플래너.",
-      "illustration": "assets/illustrations/cards/planner.png",
-      "description_override": "월간 계획과 시간 단위 주간 일정을 관리하는 개인 플래너."
-    },
-    {
       "id": 1435666091,
       "name": "yunseo-blog",
       "private": true,
