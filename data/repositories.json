@@ -172,14 +172,6 @@
       "illustration": "assets/illustrations/cards/onnx.png"
     },
     {
-      "id": 1191538200,
-      "name": "proj-rss-feed-webapp",
-      "private": true,
-      "fork": false,
-      "description": "피드 구독·폴더·읽음 상태·저장 항목을 관리하는 Next.js·Fastify 기반 개인 RSS 리더.",
-      "illustration": "assets/illustrations/cards/engram.png"
-    },
-    {
       "id": 1195096802,
       "name": "homebrew-tap",
       "private": false,

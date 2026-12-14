@@ -10,12 +10,12 @@ I build systems that help people find, understand, and work with information.
 <!-- BEGIN REPOSITORY INDEX -->
 ## Explore the workspace
 
-43 repositories · 10 public · 33 private
+42 repositories · 10 public · 32 private
 
 <table width="100%">
 <tr>
 <td align="center" width="16%"><a href="#user-content-public-work"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/illustrations/categories/public.png" alt="NUBI Public" width="110"><br><strong>Public</strong></a><br><sub>10 repositories</sub></td>
-<td align="center" width="16%"><a href="#user-content-projects"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/illustrations/categories/projects.png" alt="NUBI Projects" width="110"><br><strong>Projects</strong></a><br><sub>13 repositories</sub></td>
+<td align="center" width="16%"><a href="#user-content-projects"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/illustrations/categories/projects.png" alt="NUBI Projects" width="110"><br><strong>Projects</strong></a><br><sub>12 repositories</sub></td>
 <td align="center" width="16%"><a href="#user-content-labs"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/illustrations/categories/labs.png" alt="NUBI Labs" width="110"><br><strong>Labs</strong></a><br><sub>12 repositories</sub></td>
 <td align="center" width="16%"><a href="#user-content-study"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/illustrations/categories/study.png" alt="NUBI Study" width="110"><br><strong>Study</strong></a><br><sub>3 repositories</sub></td>
 <td align="center" width="16%"><a href="#user-content-tools"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/illustrations/categories/tools.png" alt="NUBI Tools" width="110"><br><strong>Tools</strong></a><br><sub>2 repositories</sub></td>
@@ -42,7 +42,7 @@ I build systems that help people find, understand, and work with information.
 
 <a name="projects"></a>
 
-<p><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/sections/projects.mobile.svg?v=5cb084276a71"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/sections/projects.svg?v=ee0ff50257b2" alt="Projects · 13 · 앱·서비스·완성된 결과물" width="840"></picture></p>
+<p><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/sections/projects.mobile.svg?v=ddbbbba060ae"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/sections/projects.svg?v=8b0681e1c2d6" alt="Projects · 12 · 앱·서비스·완성된 결과물" width="840"></picture></p>
 
 <p>
 <a href="https://github.com/Yunseo-Lab/proj-floe" title="proj-floe — floe: 할 일·프로젝트·반복 일정과 Google Tasks 연동을 제공하는 개인 일정 관리 웹·Android 앱."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-floe.mobile.svg?v=d5ddf66fd2c9"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-floe.svg?v=296c63a89a50" alt="proj-floe — floe: 할 일·프로젝트·반복 일정과 Google Tasks 연동을 제공하는 개인 일정 관리 웹·Android 앱." width="410"></picture></a>
@@ -56,8 +56,7 @@ I build systems that help people find, understand, and work with information.
 <a href="https://github.com/Yunseo-Lab/proj-float" title="proj-float — 메모와 할 일을 띄우고 에이전트로 맞춤 위젯을 만드는 macOS 데스크탑 앱 프로젝트."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-float.mobile.svg?v=7ba758078bd8"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-float.svg?v=50f27ffb7d18" alt="proj-float — 메모와 할 일을 띄우고 에이전트로 맞춤 위젯을 만드는 macOS 데스크탑 앱 프로젝트." width="410"></picture></a>
 <a href="https://github.com/Yunseo-Lab/proj-gwangju" title="proj-gwangju — 광주 여행 장소의 방문 기록과 날짜별 일정·동선을 관리하는 웹 앱."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-gwangju.mobile.svg?v=3d636e4b50d6"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-gwangju.svg?v=825a0518af97" alt="proj-gwangju — 광주 여행 장소의 방문 기록과 날짜별 일정·동선을 관리하는 웹 앱." width="410"></picture></a>
 <a href="https://github.com/Yunseo-Lab/proj-kakaotalk-for-agent" title="proj-kakaotalk-for-agent — OrbStack의 Android·Iris와 Hermes Agent를 연결해 방별 대화와 비서·클론 프로필을 운영하는 카카오톡 에이전트."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-kakaotalk-for-agent.mobile.svg?v=afe0a3c3e324"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-kakaotalk-for-agent.svg?v=d7de9cbff022" alt="proj-kakaotalk-for-agent — OrbStack의 Android·Iris와 Hermes Agent를 연결해 방별 대화와 비서·클론 프로필을 운영하는 카카오톡 에이전트." width="410"></picture></a>
-<a href="https://github.com/Yunseo-Lab/proj-rss-feed-webapp" title="proj-rss-feed-webapp — 피드 구독·폴더·읽음 상태·저장 항목을 관리하는 Next.js·Fastify 기반 개인 RSS 리더."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-rss-feed-webapp.mobile.svg?v=9ad18b1bb331"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-rss-feed-webapp.svg?v=c941e4bd6e2d" alt="proj-rss-feed-webapp — 피드 구독·폴더·읽음 상태·저장 항목을 관리하는 Next.js·Fastify 기반 개인 RSS 리더." width="410"></picture></a>
-<a href="https://github.com/Yunseo-Lab/proj-stickys" title="proj-stickys — Stickys macOS 앱과 배포 사이트."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-stickys.mobile.svg?v=4ddc33f5a11a"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-stickys.svg?v=411fd7f72ae0" alt="proj-stickys — Stickys macOS 앱과 배포 사이트." width="410"></picture></a>
+<a href="https://github.com/Yunseo-Lab/proj-stickys" title="proj-stickys — Stickys macOS 앱과 배포 사이트."><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-stickys.mobile.svg?v=e03f0ebef166"><img src="https://raw.githubusercontent.com/Yunseo-Lab/Yunseo-Lab/main/assets/generated/cards/proj-stickys.svg?v=411fd7f72ae0" alt="proj-stickys — Stickys macOS 앱과 배포 사이트." width="410"></picture></a>
 </p>
 
 <a name="labs"></a>
