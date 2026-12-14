@@ -352,6 +352,14 @@
       "illustration": "assets/illustrations/categories/projects.png"
     },
     {
+      "id": 1495702781,
+      "name": "proj-brain-extension",
+      "private": true,
+      "fork": false,
+      "description": "여러 AI 에이전트와 사용자가 함께 쓰는 개인용 기억·인증 허브 설계.",
+      "illustration": "assets/illustrations/categories/projects.png"
+    },
+    {
       "id": 1496198580,
       "name": "proj-float",
       "private": true,
