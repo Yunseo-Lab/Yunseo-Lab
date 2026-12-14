@@ -172,14 +172,6 @@
       "illustration": "assets/illustrations/cards/onnx.png"
     },
     {
-      "id": 1163390077,
-      "name": "proj-chat-frontend",
-      "private": true,
-      "fork": false,
-      "description": "대화 세션과 메시지 기록을 관리하는 React·assistant-ui 기반 AI 채팅 프론트엔드.",
-      "illustration": "assets/illustrations/cards/chat.png"
-    },
-    {
       "id": 1191538200,
       "name": "proj-rss-feed-webapp",
       "private": true,

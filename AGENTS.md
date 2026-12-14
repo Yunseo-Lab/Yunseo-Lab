@@ -20,7 +20,7 @@
 - `private-`로 시작하는 비공개 리포는 동기화 시 자동으로 제외한다. GitHub 공개 여부와 접근 권한은 별개로 유지한다.
 - 새 일반 비공개 이름은 소문자 kebab-case로 쓴다. 기존 공개 리포의 고유 표기와 fork 이름은 보존한다.
 - 실습·구현이 중심이면 보통 `proj-` 또는 `lab-`, 학습 기록이 중심이면 `study-`, 개인 위키·블로그·포트폴리오는 yunseo 분류다. 단순히 코드가 있다는 이유로 승인된 기존 분류를 바꾸지 않는다.
-- `lab-hello-agent`, `lab-embedding-classification`, `lab-langchain-mcp`, `lab-ref-ranker`는 실험이다. `proj-chat-frontend`는 프로젝트다. `tool-auto-video-downloader`는 도구의 기준 사례다.
+- `lab-hello-agent`, `lab-embedding-classification`, `lab-langchain-mcp`, `lab-ref-ranker`는 실험이다. `proj-floe`는 프로젝트다. `tool-auto-video-downloader`는 도구의 기준 사례다.
 - `Yunseo-Lab.github.io`는 이름 변경 금지 예외다. 현재 목록에 없더라도 임의로 만들거나 복원하지 않는다. 다시 나타나면 실제 공개 여부와 의도를 확인하고, 비공개라면 승인된 `category_override`로 원래 이름을 유지한다.
 - 프로필 동기화를 이유로 원격 리포 이름·공개 여부·보관 상태를 임의로 바꾸지 않는다. 그런 변경은 사용자가 요청한 작업 범위에서만 수행한다. 동기화 스크립트는 원격 설정을 변경하지 않는다.
 
